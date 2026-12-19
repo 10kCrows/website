@@ -55,9 +55,9 @@ a {
 #bouquet {
     position: absolute;
     right: 10vw;
-    bottom: 100vh;
+    bottom: 60vh;
     width: 8vw;
-    height: 111px;
+    height: 130px;
 }
 
 @keyframes glowPulse {

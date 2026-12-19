@@ -68,6 +68,14 @@ a {
     height: 160px;
 }
 
+#scientist {
+    position: absolute;
+    left: 20vw;
+    bottom: 35vh;
+    width: 11vw;
+    height: 300px;
+}
+
 @keyframes glowPulse {
     0% {
         opacity: 0.6;

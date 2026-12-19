@@ -52,6 +52,14 @@ a {
     animation: glowPulse 4s ease-in-out infinite;
 }
 
+#bouquet {
+    position: absolute;
+    right: 7vw;
+    bottom: 10vh;
+    width: 10vw;
+    height: 500px;
+}
+
 @keyframes glowPulse {
     0% {
         opacity: 0.6;

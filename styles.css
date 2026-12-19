@@ -129,3 +129,22 @@ a:hover {
     color: white;
     text-decoration: none;
 }
+
+#home a {
+    font-size: 30px;
+    left: 2vw;
+}
+
+#sound-btn {
+    font-size: 30px;
+    left: 2vw;
+    cursor: pointer;
+    color: #28adff;
+
+    animation: rainPulse 3s infinite ease-in-out;
+}
+
+#sound-btn:hover {
+    color: white;
+    text-decoration: none;
+}

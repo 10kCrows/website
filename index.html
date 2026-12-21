@@ -1,30 +1,59 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <title>Ten Thousand Crows</title>
     <style>
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: black;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: black;
+            border: 1px solid #39FF14;
+        }
+
+        @supports not selector(::-webkit-scrollbar) {
+            html {
+                scrollbar-color: #39ff14 #000000;
+            }
+        }
+
         body {
             text-align: center;
-            font-family: Arial, sans-serif;
-            background-image: url(stars.gif);
+            /* font-family: Arial, sans-serif; */
+            font: normal 11px Trebuchet MS;
+            line-height: 12px;
+            background-image: url(stars.png);
             color: #39FF14;
+            background-attachment: fixed;
+            min-height: 150vh;
         }
 
         h1 {
-            margin-bottom: 10px; /* shrink the gap under the header */
+            margin-bottom: 10px;
+            /* shrink the gap under the header */
         }
 
         img {
-            margin: 10px 0; /* shrink the space around the crow */
-            max-width: 200px; /* optional: resize the crow if it feels too big */
+            margin: 10px 0;
+            /* shrink the space around the crow */
+            max-width: 200px;
+            /* optional: resize the crow if it feels too big */
         }
 
         p {
-            margin-top: 5px; /* bring text closer to the crow */
+            margin-top: 5px;
+            /* bring text closer to the crow */
         }
 
-        h1, p {
+        h1,
+        p {
             text-shadow: 0 0 5px #39FF14, 0 0 10px #39FF14, 0 0 20px #39FF14, 0 0 40px #39FF14;
             animation: pulse 2s infinite;
         }
@@ -48,55 +77,84 @@
             margin: 20px 0;
         }
 
-            nav ul {
-                list-style: none;
-                padding: 0;
-                display: inline-flex;
-                gap: 2rem;
-            }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: inline-flex;
+            gap: 2rem;
+        }
 
-            nav a {
-                color: #39ff14; /* neon green */
-                text-decoration: none;
-                font-weight: bold;
-                text-shadow: 0 0 8px #39ff14;
-                transition: 0.2s;
-            }
+        nav a {
+            color: #39ff14;
+            /* neon green */
+            text-decoration: none;
+            font-weight: bold;
+            text-shadow: 0 0 8px #39ff14;
+            transition: 0.2s;
+        }
 
-                nav a:hover {
-                    color: #fff;
-                    text-shadow: 0 0 12px #39ff14, 0 0 24px #39ff14;
-                }
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 12px #39ff14, 0 0 24px #39ff14;
+        }
 
+        .panel {
+            background-color: rgba(0, 0, 0, 0.85);
+            border: 1px solid #39ff14;
+            width: 100%;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            box-shadow: 0 0 15px rgba(57, 255, 20, 0.4);
+            border-radius: 0px;
+        }
+
+        a:hover {
+            cursor: crosshair;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            gap: 15px;
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+            align-items: start;
+        }
     </style>
 </head>
+
 <body>
     <h1>Ten Thousand Crows</h1>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <!-- <li><a href="about.html">About</a></li> -->
-            <li><a href="art.html">Art</a></li>
-            <li><a href="blind-spot.html">Blind Spot</a></li>
-            <li><a href="code.html">Code</a></li>
-            <!-- <li><a href="contact.html">Contact</a></li> -->
-        </ul>
-    </nav>
+    <div class="layout">
+
+        <div class="panel sidebar">
+            <h2>About Me</h2>
+            <p>Coming soon...</p>
+        </div>
+
+        <div class="panel">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <!-- <li><a href="about.html">About</a></li> -->
+                    <li><a href="art.html">Art</a></li>
+                    <li><a href="blind-spot.html">Blind Spot</a></li>
+                    <li><a href="code.html">Code</a></li>
+                    <!-- <li><a href="contact.html">Contact</a></li> -->
+                </ul>
+            </nav>
 
 
-    <img src="crow.png" alt="Crow">
-    <p>WELCOME TO MY TWISTED MIND...HEHE.......</p>
+            <img src="crow.png" alt="Crow">
+            <p>WELCOME TO MY TWISTED MIND...HEHE.......</p>
 
-    <img src="under_construction.gif" alt="Under Construction" />
+            <img src="under_construction.gif" alt="Under Construction" />
+        </div>
+
+    </div>
 </body>
+
 </html>
-
-
-
-
-
-
-
-
-
